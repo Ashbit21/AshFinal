@@ -136,3 +136,146 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+Assets/FPS.meta
+Assets/FPS/3D Stuff.meta
+Assets/FPS/3D Stuff/FaceMaterial.mat
+Assets/FPS/3D Stuff/FaceMaterial.mat.meta
+Assets/FPS/3D Stuff/FaceSkin.png.meta
+Assets/FPS/3D Stuff/Low Friction.physicMaterial
+Assets/FPS/3D Stuff/Low Friction.physicMaterial.meta
+Assets/FPS/3D Stuff/Yellow.mat
+Assets/FPS/3D Stuff/Yellow.mat.meta
+Assets/FPS/FPS.unity
+Assets/FPS/FPS.unity.meta
+Assets/FPS/Prefabs.meta
+Assets/FPS/Prefabs/Bullet 3D.prefab
+Assets/FPS/Prefabs/Bullet 3D.prefab.meta
+Assets/FPS/Prefabs/First Person Player.prefab
+Assets/FPS/Prefabs/First Person Player.prefab.meta
+Assets/FPS/Prefabs/Friend.prefab
+Assets/FPS/Prefabs/Friend.prefab.meta
+Assets/FPS/Scripts.meta
+Assets/FPS/Scripts/FirstPersonController.cs
+Assets/FPS/Scripts/FirstPersonController.cs.meta
+Assets/FPS/Scripts/NPCController.cs
+Assets/FPS/Scripts/NPCController.cs.meta
+Assets/FPS/Scripts/Projectile3DController.cs
+Assets/FPS/Scripts/Projectile3DController.cs.meta
+Assets/Generic Assets/Dust Mat.mat
+Assets/Generic Assets/Dust Mat.mat.meta
+Assets/Generic Assets/Dust.png
+Assets/Generic Assets/Dust.png.meta
+Assets/Generic Assets/Flag.png
+Assets/Generic Assets/Flag.png.meta
+Assets/Generic Assets/Floor.prefab
+Assets/Generic Assets/Floor.prefab.meta
+Assets/Generic Assets/Frown.png
+Assets/Generic Assets/Frown.png.meta
+Assets/Generic Assets/Indoors.png
+Assets/Generic Assets/Indoors.png.meta
+Assets/Generic Assets/Leg.png
+Assets/Generic Assets/Leg.png.meta
+Assets/Generic Assets/Outdoors.png
+Assets/Generic Assets/Outdoors.png.meta
+Assets/Generic Assets/Pole.png
+Assets/Generic Assets/Pole.png.meta
+Assets/Generic Assets/SadVampire.png
+Assets/Generic Assets/SadVampire.png.meta
+Assets/Generic Assets/Smile.png
+Assets/Generic Assets/Smile.png.meta
+Assets/Generic Assets/Spelunky.png
+Assets/Generic Assets/Spelunky.png.meta
+Assets/Grid Game.meta
+Assets/Grid Game/GridGame.unity
+Assets/Grid Game/GridGame.unity.meta
+Assets/Grid Game/Prefabs.meta
+Assets/Grid Game/Prefabs/Grid Enemy.prefab
+Assets/Grid Game/Prefabs/Grid Enemy.prefab.meta
+Assets/Grid Game/Prefabs/Grid Manager.prefab
+Assets/Grid Game/Prefabs/Grid Manager.prefab.meta
+Assets/Grid Game/Prefabs/Grid Player.prefab
+Assets/Grid Game/Prefabs/Grid Player.prefab.meta
+Assets/Grid Game/Prefabs/Tile.prefab
+Assets/Grid Game/Prefabs/Tile.prefab.meta
+Assets/Grid Game/Scripts.meta
+Assets/Grid Game/Scripts/GridEnemyController.cs
+Assets/Grid Game/Scripts/GridEnemyController.cs.meta
+Assets/Grid Game/Scripts/GridManager.cs
+Assets/Grid Game/Scripts/GridManager.cs.meta
+Assets/Grid Game/Scripts/GridPlayerController.cs
+Assets/Grid Game/Scripts/GridPlayerController.cs.meta
+Assets/Grid Game/Scripts/TileContentsController.cs
+Assets/Grid Game/Scripts/TileContentsController.cs.meta
+Assets/Grid Game/Scripts/TileController.cs
+Assets/Grid Game/Scripts/TileController.cs.meta
+Assets/Platformer.meta
+Assets/Platformer/Animations.meta
+Assets/Platformer/Animations/Flag.meta
+Assets/Platformer/Animations/Flag/Flag.controller
+Assets/Platformer/Animations/Flag/Flag.controller.meta
+Assets/Platformer/Animations/Flag/Idle.anim
+Assets/Platformer/Animations/Flag/Idle.anim.meta
+Assets/Platformer/Animations/Flag/Spin.anim
+Assets/Platformer/Animations/Flag/Spin.anim.meta
+Assets/Platformer/Animations/Friend.meta
+Assets/Platformer/Animations/Friend/Friend.controller
+Assets/Platformer/Animations/Friend/Friend.controller.meta
+Assets/Platformer/Animations/Friend/Idle.anim
+Assets/Platformer/Animations/Friend/Idle.anim.meta
+Assets/Platformer/Animations/Friend/Walking.anim
+Assets/Platformer/Animations/Friend/Walking.anim.meta
+Assets/Platformer/Audio.meta
+Assets/Platformer/Audio/Attribution.txt
+Assets/Platformer/Audio/Attribution.txt.meta
+Assets/Platformer/Audio/Jump.wav
+Assets/Platformer/Audio/Jump.wav.meta
+Assets/Platformer/Audio/Ouch.mp3
+Assets/Platformer/Audio/Ouch.mp3.meta
+Assets/Platformer/Audio/Victory.wav
+Assets/Platformer/Audio/Victory.wav.meta
+Assets/Platformer/Platformer.unity
+Assets/Platformer/Platformer.unity.meta
+Assets/Platformer/Prefabs.meta
+Assets/Platformer/Prefabs/Enemy.prefab
+Assets/Platformer/Prefabs/Enemy.prefab.meta
+Assets/Platformer/Prefabs/Flag.prefab
+Assets/Platformer/Prefabs/Flag.prefab.meta
+Assets/Platformer/Prefabs/Player.prefab
+Assets/Platformer/Prefabs/Player.prefab.meta
+Assets/Platformer/Scripts.meta
+Assets/Platformer/Scripts/EnemyScript.cs
+Assets/Platformer/Scripts/EnemyScript.cs.meta
+Assets/Platformer/Scripts/FlagScript.cs
+Assets/Platformer/Scripts/FlagScript.cs.meta
+Assets/Platformer/Scripts/GameManager.cs
+Assets/Platformer/Scripts/GameManager.cs.meta
+Assets/Platformer/Scripts/PlayerScript.cs
+Assets/Platformer/Scripts/PlayerScript.cs.meta
+Assets/Top Down.meta
+Assets/Top Down/Prefabs.meta
+Assets/Top Down/Prefabs/Exit.prefab
+Assets/Top Down/Prefabs/Exit.prefab.meta
+Assets/Top Down/Prefabs/Monster.prefab
+Assets/Top Down/Prefabs/Monster.prefab.meta
+Assets/Top Down/Prefabs/Projectile.prefab
+Assets/Top Down/Prefabs/Projectile.prefab.meta
+Assets/Top Down/Prefabs/Top-Down Player.prefab
+Assets/Top Down/Prefabs/Top-Down Player.prefab.meta
+Assets/Top Down/Scripts.meta
+Assets/Top Down/Scripts/MonsterController.cs
+Assets/Top Down/Scripts/MonsterController.cs.meta
+Assets/Top Down/Scripts/PlayerMovement.cs
+Assets/Top Down/Scripts/PlayerMovement.cs.meta
+Assets/Top Down/Scripts/ProjectileController.cs
+Assets/Top Down/Scripts/ProjectileController.cs.meta
+Assets/Top Down/TopDownShooter.unity
+Assets/Top Down/TopDownShooter.unity.meta
+Assets/Vis Novel.meta
+Assets/Vis Novel/Prefabs.meta
+Assets/Vis Novel/Prefabs/Dialogue Manager.prefab
+Assets/Vis Novel/Prefabs/Dialogue Manager.prefab.meta
+Assets/Vis Novel/Scripts.meta
+Assets/Vis Novel/Scripts/DialogueManager.cs
+Assets/Vis Novel/Scripts/DialogueManager.cs.meta
+Assets/Vis Novel/VisNovel.unity
+Assets/Vis Novel/VisNovel.unity.meta
