@@ -15,21 +15,13 @@ public class Controller : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Vector3 pos = transform.position;
         
-        //If I hit left, go left
-        if (Keyboard.current.leftArrowKey.isPressed)
-            pos += new Vector3(-moveSpeed * Time.deltaTime, 0, 0);
-        //If I hit right, go right
-        else if (Keyboard.current.rightArrowKey.isPressed)
-            pos += new Vector3(moveSpeed * Time.deltaTime, 0, 0);
-        
-        //If I go off the edges of the screen, don't
-        if (pos.x > ScreenBounds || pos.x < -ScreenBounds)
-            pos.x = Mathf.Clamp(pos.x, -ScreenBounds, ScreenBounds);
-        
-        //Plug in the position I calculated to my transform
-        transform.position = pos;
+        float moveInput = Input.GetAxisRaw("Horizontal");
+        transform.Translate(Vector2.right * moveInput * moveSpeed * Time.deltaTime);
+
+       
+        float clampedX = Mathf.Clamp(transform.position.x, -boundaryX, boundaryX);
+        transform.position = new Vector2(clampedX, transform.position.y);
 
         //shoot with space
         if (Input.GetKeyDown(KeyCode.Space))
