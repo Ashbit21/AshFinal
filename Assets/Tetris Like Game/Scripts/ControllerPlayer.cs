@@ -11,11 +11,16 @@ public class Controller : MonoBehaviour
     public GameObject Bullets;
     public Transform firePoint;
     public float ScreenBounds;
+    public GameObject bomb;
 
     // Update is called once per frame
     void Update()
     {
-        
+         if (Input.GetKeyDown(KeyCode.B))
+        {
+            Instantiate(bomb, firePoint.position, Quaternion.identity);
+        }
+
         float moveInput = Input.GetAxisRaw("Horizontal");
         transform.Translate(Vector2.right * moveInput * moveSpeed * Time.deltaTime);
 

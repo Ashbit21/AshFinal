@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 
 public class BlocksFalling : MonoBehaviour
 {
-    public float fallSpeed = 1.0f; 
+    public float fallSpeed = 3.0f; 
     public float floorY = -4.0f;   
     
     private float timer = 0f;
