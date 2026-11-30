@@ -250,7 +250,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a507be8f90db0fd468e8b61e02245e52, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMovement
-  moveSpeed: 7
+  moveSpeed: 12
   screenEdge: 8.5
 --- !u!1 &667540209 stripped
 GameObject:
@@ -487,6 +487,54 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1905577239
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1905577241}
+  - component: {fileID: 1905577240}
+  m_Layer: 0
+  m_Name: Spawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1905577240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1905577239}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a562a09fd79d9ed46aa78d6c19fa55cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
+  enemyPrefab: {fileID: 602650801}
+  minGridX: -8
+  maxGridX: 8
+  topGridY: 17
+--- !u!4 &1905577241
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1905577239}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.52649, y: -0.75975, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1953459214
 GameObject:
   m_ObjectHideFlags: 0
@@ -640,11 +688,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3560464039543036257, guid: e83fcb27b03e9064f919b5cefba1b976, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.14
+      value: -0.36
       objectReference: {fileID: 0}
     - target: {fileID: 3560464039543036257, guid: e83fcb27b03e9064f919b5cefba1b976, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -9.41
+      value: -3.07
       objectReference: {fileID: 0}
     - target: {fileID: 3560464039543036257, guid: e83fcb27b03e9064f919b5cefba1b976, type: 3}
       propertyPath: m_LocalPosition.z
@@ -855,3 +903,4 @@ SceneRoots:
   - {fileID: 5377931437329913954}
   - {fileID: 5855630527559479343}
   - {fileID: 1747348862}
+  - {fileID: 1905577241}

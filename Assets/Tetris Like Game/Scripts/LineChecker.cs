@@ -2,14 +2,14 @@ using UnityEngine;
 
 public class LineChecker : MonoBehaviour
 {
-    public int rowWidth = 10;      // How many blocks fit across the screen
-    public float startX = -4.5f;   // Leftmost block X position
-    public float floorY = -4.0f;   // Bottom row Y position
-    public int totalRows = 10;     // How high the stack can go
+    public int rowWidth = 10;      
+    public float startX = -4.5f;   
+    public float floorY = -4.0f;   
+    public int totalRows = 10;     
 
     public void CheckAllRows()
     {
-        // Loop through every row from bottom to top
+        
         for (int row = 0; row < totalRows; row++)
         {
             float currentY = floorY + row;
@@ -18,7 +18,7 @@ public class LineChecker : MonoBehaviour
             {
                 ClearRow(currentY);
                 DropBlocksAbove(currentY);
-                row--; // Check this same row again since new blocks dropped into it
+                row--; 
             }
         }
     }
@@ -59,12 +59,12 @@ public class LineChecker : MonoBehaviour
 
     void DropBlocksAbove(float clearedY)
     {
-        // Find every locked block in the game
+        
         GameObject[] allBlocks = GameObject.FindGameObjectsWithTag("BlockLocked");
 
         foreach (GameObject block in allBlocks)
         {
-            // If the block is higher than the row we just cleared, move it down 1 unit
+            
             if (block.transform.position.y > clearedY)
             {
                 block.transform.position += Vector3.down;

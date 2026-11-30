@@ -3,7 +3,7 @@ using UnityEngine;
 public class BombPlus : MonoBehaviour
 {
     public float speed = 12f;
-    public bool isBomb = false; // Check this box in the Inspector ONLY on the Bomb prefab!
+    public bool isBomb = false; 
 
     void Update()
     {
@@ -18,7 +18,6 @@ public class BombPlus : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        // Normal Laser hits an Alien
         if (!isBomb && other.CompareTag("Enemy"))
         {
             other.GetComponent<EnemyAddon>().TakeDamage();
@@ -27,8 +26,8 @@ public class BombPlus : MonoBehaviour
         // Bomb hits a Locked Block to clear space
         else if (isBomb && other.CompareTag("BlockLocked") || other.CompareTag("BlockFalling"))
         {
-            Destroy(other.gameObject); // Delete the block
-            Destroy(gameObject);       // Delete the bomb
+            Destroy(other.gameObject); 
+            Destroy(gameObject);       
         }
     }
 }
